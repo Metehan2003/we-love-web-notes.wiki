@@ -6,8 +6,6 @@
 #  Onderwerpen
 * Julia Miocene
 * CSS en HTML animaties
-* Merlo Andres
-* Graphic skills
 * Codepen
 
 ***
@@ -36,4 +34,6 @@ eten is.
 
 
 ***
-# Merlo Andres 
+
+
+
