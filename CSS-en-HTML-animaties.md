@@ -20,8 +20,9 @@ Het IDE team bij Gitlab is 1 van de teams van create stage waar ze bezig zijn me
 # CSS & HTML animaties
 Julia is bezig met het maken van animaties zonder javascript en dat laat ze ook zien in haar youtube video's en op codepen.
 Ik heb een aantal animaties op codepen bekeken zoals designers, pure CSS "Moustached Nanny" en pure CSS monument valley 2 en
-ik vind het interessant dat je zoveel kan doen met CSS en HTML alleen. Ook heeft ze youtube video's waarbij ze laat zien hoe
-zij de animaties maakt zoals de video want some CSS noodle waarbij het gaat om een animatie van een man die noodles aan het 
+ik vind het indrukwekkend dat je zoveel kan doen met alleen CSS en HTML, ik zou zelf later ook animaties willen maken met CSS EN HTML.
+Ook maakt Julia youtube video's waarbij ze laat zien hoe
+zij de animaties maakt zoals de video "want some CSS noodle" waarbij het gaat om een animatie van een man die noodles aan het 
 eten is.
 > ### bronnen
 ### Codepen
