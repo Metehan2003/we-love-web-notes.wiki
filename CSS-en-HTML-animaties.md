@@ -16,6 +16,7 @@ Julia Miocene is een product designer in Amsterdam en heeft al 11 jaar ervaring 
 Ze is bezig met webdesign maar heeft ook ervaring in mobiledesign. Bij design werkt Julia ernaar toe om het simpel en toegankelijk te houden.
 Ze is lid van het IDE team bij Gitlab en daar is ze bezig met Web IDE en Remote Development.
 Het IDE team bij Gitlab is 1 van de teams van create stage waar ze bezig zijn met het maken van tools voor developers.
-
+> # bron
+* https://miocene.io/
 ***
 
